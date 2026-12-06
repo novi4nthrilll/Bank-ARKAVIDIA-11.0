@@ -1,0 +1,7 @@
+Yesterday was Day 0 of me discovering this kind of stuff, and now it's Day 1. Thankfully, I managed to patch it in time (and I hope I've patched it correctly). So, please help me test it! (ehe) Btw, which quint is your favorite?
+
+Me? I'm #teamitsuki, btw.
+
+p.s.: please do it locally first (be kind to the infra and the admin :D). Also, I hope you'll keep the solution to yourself and not discuss it until it's properly patched.
+
+Author: k4tou

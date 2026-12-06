@@ -1,0 +1,5 @@
+Super very awful. But it is so secure that even the key is not enough to decrypt message.
+
+Notes: The flag content you must find is a hex string, once you found it just wrap it in ARKAV{}.
+
+Author: SleepyBanana

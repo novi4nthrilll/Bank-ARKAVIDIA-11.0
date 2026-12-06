@@ -1,0 +1,5 @@
+Have you ever pwned an Android kernel been an intern with your life on the line?
+
+p.s.: flag in /dev/vda, and please do it locally first (be kind to the infra and the admin :D). Maaf kalau belum native :( Use a full-sized terminal and ARM environment for a better experience!
+
+Author: k4tou

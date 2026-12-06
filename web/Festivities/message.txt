@@ -1,0 +1,5 @@
+Honestly, I have no idea how to make a good chall.
+
+p.s.: The provided URL leads to the instancer (and not the challenge), so enter your CTFd token to launch the challenge. You can generate one here: https://ctf.arkavidia.com/settings -> Access Tokens -> Generate Oh, and also, please do it locally first :3
+
+Author: k4tou
